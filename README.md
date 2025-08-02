@@ -1,4 +1,4 @@
-# FinRobot ADK - Expert Investor Agent
+# FinRobot ADK - An ADK based FinRobot implementation that involves multiple agents
 
 This project contains an ADK (Agent Development Kit) agent that fetches and analyzes 10-K reports from the SEC to provide comprehensive financial analysis.
 
